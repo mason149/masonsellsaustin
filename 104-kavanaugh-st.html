@@ -95,7 +95,15 @@ footer{border-top:1px solid var(--line);padding:46px 0;text-align:center}.foot-b
 .lbody{grid-template-columns:1fr;gap:38px}.facts{position:static}
 }
 @media(max-width:560px){.wrap,.narrow{padding:0 20px}.feat ul{grid-template-columns:1fr}.thumbs{grid-template-columns:repeat(3,1fr)}.lhead .top{align-items:flex-start}}
-.thumbs{display:flex;overflow-x:auto;gap:10px;padding-bottom:6px;scroll-snap-type:x proximity}.thumbs button{flex:0 0 150px;scroll-snap-align:start}@media(max-width:560px){.thumbs button{flex-basis:110px}}</style>
+.thumbs{display:flex;overflow-x:auto;gap:10px;padding-bottom:6px;scroll-snap-type:x proximity}.thumbs button{flex:0 0 150px;scroll-snap-align:start}@media(max-width:560px){.thumbs button{flex-basis:110px}}.vtour-wrap{margin:0 0 44px}.vtour-wrap .eyebrow{margin-bottom:14px}
+.vtour{position:relative;aspect-ratio:16/9;background:#000;border:1px solid var(--line);border-radius:3px;overflow:hidden;cursor:pointer}
+.vtour img{width:100%;height:100%;object-fit:cover;opacity:.82;transition:opacity .3s,transform .6s}.vtour:hover img{opacity:1;transform:scale(1.02)}
+.vtour .play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}
+.vtour .play span{width:92px;height:92px;border-radius:50%;background:rgba(12,13,15,.72);border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;transition:background .3s}
+.vtour:hover .play span{background:rgba(196,165,99,.25)}
+.vtour .play span:after{content:"";border-left:24px solid var(--gold);border-top:14px solid transparent;border-bottom:14px solid transparent;margin-left:7px}
+.vtour .play em{font-style:normal;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink);background:rgba(12,13,15,.6);padding:6px 12px;border-radius:2px}
+.vtour iframe{position:absolute;inset:0;width:100%;height:100%;border:0}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Residence", "name": "104 Kavanaugh St", "url": "https://masonsellsaustin.com/104-kavanaugh-st", "image": "https://masonsellsaustin.com/104-kavanaugh-st-1.jpg", "offers": {"@type": "Offer", "price": "389000", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}}</script>
 </head>
 <body>
@@ -125,7 +133,7 @@ footer{border-top:1px solid var(--line);padding:46px 0;text-align:center}.foot-b
 </div>
 </header>
 <main class="wrap lbody">
-<div class="prose">
+<div class="prose"><div class="vtour-wrap"><div class="eyebrow">Video Tour</div><div class="vtour" id="vtour" data-id="xgkRhi_ENvs" role="button" tabindex="0" aria-label="Play the video tour of 104 Kavanaugh St"><img src="https://i.ytimg.com/vi/xgkRhi_ENvs/maxresdefault.jpg" alt="Video tour of 104 Kavanaugh St" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/xgkRhi_ENvs/hqdefault.jpg'" /><div class="play"><span></span><em>Watch the video tour</em></div></div></div>
 <h2>About this home</h2>
 <p>Welcome to 104 Kavanaugh Drive in MorningStar — one of the most underrated master-planned communities in the Georgetown and Liberty Hill corridor, and a home where all of the upgrades you&#x27;d normally be writing checks for after closing on new construction are already done. This is the layout everybody is looking for with 4 bedrooms plus a dedicated office, the primary bedroom and office both on the main level, a guest half bath down for hosting, and 3 bedrooms, a full bath, and a huge loft upstairs perfect for a game room, playroom, or second living area. Features and upgrades include: timeless brick exterior; fully landscaped with gutters all the way around the house; LVP flooring throughout the living areas; thick granite countertops and taller cabinets than the comparable builds in this corridor; rubbed bronze finishes; windows all the way across the back bathing the main level in natural light; huge primary suite with a fully built-out bathroom; storage everywhere including a full under-stairs closet and attic storage; large garage; extended back patio; a real Tuff Shed in the backyard so the garage stays for cars; and a big backyard ready to make your own.</p><p>MorningStar features over 75 acres of greenbelt with two resort-style pools, a splash pad, dog park, disc golf course, fishing pond, sports courts, playgrounds, an event lawn, and miles of trails — several just a short walk from the house. We are about 2 minutes from HEB, new restaurants opening left and right at the 29 and Ronald Reagan intersection including Chuy&#x27;s and Hopdoddy, and with the 183 toll expansion making the commute toward the Domain and Austin dramatically easier. We are also in Liberty Hill ISD zoned for Tierra Rosa Elementary, Santa Rita Middle School, and Legacy Ranch High School.</p><p>Enjoy the charm of Georgetown with the Georgetown Square, the Rivery area, Blue Hole, and all of the parks Georgetown has to offer. Don&#x27;t miss this one!</p>
 <div class="feat">
@@ -178,5 +186,6 @@ function nav(d){cur=(cur+d+imgs.length)%imgs.length;setImg(cur);}
 document.getElementById('lb').addEventListener('click',function(e){if(e.target===this)closeLb();});
 document.addEventListener('keydown',function(e){if(!document.getElementById('lb').classList.contains('open'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')nav(-1);if(e.key==='ArrowRight')nav(1);});
 </script>
+<script>(function(){var v=document.getElementById('vtour');if(!v)return;function go(){if(v.dataset.on)return;v.dataset.on=1;v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+v.dataset.id+'?autoplay=1&rel=0&modestbranding=1" title="Video tour" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>';}v.addEventListener('click',go);v.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});})();</script>
 </body>
 </html>

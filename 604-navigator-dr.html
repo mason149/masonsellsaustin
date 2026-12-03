@@ -95,7 +95,15 @@ footer{border-top:1px solid var(--line);padding:46px 0;text-align:center}.foot-b
 .lbody{grid-template-columns:1fr;gap:38px}.facts{position:static}
 }
 @media(max-width:560px){.wrap,.narrow{padding:0 20px}.feat ul{grid-template-columns:1fr}.thumbs{grid-template-columns:repeat(3,1fr)}.lhead .top{align-items:flex-start}}
-</style>
+.vtour-wrap{margin:0 0 44px}.vtour-wrap .eyebrow{margin-bottom:14px}
+.vtour{position:relative;aspect-ratio:16/9;background:#000;border:1px solid var(--line);border-radius:3px;overflow:hidden;cursor:pointer}
+.vtour img{width:100%;height:100%;object-fit:cover;opacity:.82;transition:opacity .3s,transform .6s}.vtour:hover img{opacity:1;transform:scale(1.02)}
+.vtour .play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}
+.vtour .play span{width:92px;height:92px;border-radius:50%;background:rgba(12,13,15,.72);border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;transition:background .3s}
+.vtour:hover .play span{background:rgba(196,165,99,.25)}
+.vtour .play span:after{content:"";border-left:24px solid var(--gold);border-top:14px solid transparent;border-bottom:14px solid transparent;margin-left:7px}
+.vtour .play em{font-style:normal;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink);background:rgba(12,13,15,.6);padding:6px 12px;border-radius:2px}
+.vtour iframe{position:absolute;inset:0;width:100%;height:100%;border:0}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Residence", "name": "604 Navigator Drive", "url": "https://masonsellsaustin.com/604-navigator-dr", "image": "https://images.homes.com/listings/112/3014844805-766974332/604-navigator-dr-austin-tx-primaryphoto.jpg", "offers": {"@type": "Offer", "price": "899990", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}}</script>
 </head>
 <body>
@@ -125,7 +133,7 @@ footer{border-top:1px solid var(--line);padding:46px 0;text-align:center}.foot-b
 </div>
 </header>
 <main class="wrap lbody">
-<div class="prose">
+<div class="prose"><div class="vtour-wrap"><div class="eyebrow">Video Tour</div><div class="vtour" id="vtour" data-id="IH6JOZIGjss" role="button" tabindex="0" aria-label="Play the video tour of 604 Navigator Drive"><img src="https://i.ytimg.com/vi/IH6JOZIGjss/maxresdefault.jpg" alt="Video tour of 604 Navigator Drive" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/IH6JOZIGjss/hqdefault.jpg'" /><div class="play"><span></span><em>Watch the video tour</em></div></div></div>
 <h2>About this home</h2>
 <p>All 4 bedrooms are on the main level, on an 80-foot-wide, quarter-acre lot in Highland Horizon. Only the loft and a half bath are upstairs, so this 3,727 sqft David Weekley home lives like a single story. 4 bedrooms, 3.5 baths, a dedicated office, loft, formal dining, and a guest bedroom with its own ensuite bath.</p><p>Upgrades include: roof replaced in 2022; water heater replaced in 2020; engineered hardwood flooring; double ovens and gas cooktop in the kitchen; extended outdoor living area with a full outdoor kitchen; custom landscaping with front and back sprinklers; bay windows in the primary bedroom; oversized primary bath and shower; custom closets; custom crown molding and trim carpentry; custom blinds; built-in indoor and outdoor speaker system; owned water softener; 2.5-car garage. Home warranty included. Zoned to Great Oaks Elementary, Cedar Valley Middle, and Round Rock High in Round Rock ISD.</p><p>2 minutes to HEB, quick access to SH 45 and Mopac, and 13 minutes to the Domain. Don&#x27;t miss this one!</p>
 <div class="feat">
@@ -178,5 +186,6 @@ function nav(d){cur=(cur+d+imgs.length)%imgs.length;setImg(cur);}
 document.getElementById('lb').addEventListener('click',function(e){if(e.target===this)closeLb();});
 document.addEventListener('keydown',function(e){if(!document.getElementById('lb').classList.contains('open'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')nav(-1);if(e.key==='ArrowRight')nav(1);});
 </script>
+<script>(function(){var v=document.getElementById('vtour');if(!v)return;function go(){if(v.dataset.on)return;v.dataset.on=1;v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+v.dataset.id+'?autoplay=1&rel=0&modestbranding=1" title="Video tour" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>';}v.addEventListener('click',go);v.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});})();</script>
 </body>
 </html>
